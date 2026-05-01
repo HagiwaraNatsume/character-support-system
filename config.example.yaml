@@ -1,0 +1,8 @@
+
+openai_api_key: "xxxxx"
+
+spotify:
+  client_id: "xxx"
+  client_secret: "xxx"
+
+esp32_ip: "XXX.XXX.X.XX"
